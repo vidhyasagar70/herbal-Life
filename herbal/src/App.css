@@ -1,0 +1,40 @@
+body {
+  background: #f5f8f6;
+  color: #233;
+  font-family: 'Segoe UI', 'Helvetica Neue', 'Arial', 'sans-serif';
+}
+
+.hero-section {
+  min-height: 360px;
+  background: linear-gradient(120deg, #e8faee 35%, #b7eedb 100%);
+  padding: 60px 0;
+  box-shadow: 0 6px 36px #b9ead444;
+}
+.hero-section h1 {
+  color: #18a261;
+  font-size: 2.8rem;
+  font-weight: 900;
+  letter-spacing: 2px;
+}
+.hero-section .brand-accent {
+  color: #1bc377;
+}
+.hero-section .hero-cta {
+  background: linear-gradient(90deg, #15db6e, #38e8a4 90%);
+  border: none;
+  font-weight: bold;
+  border-radius: 1em;
+  font-size: 1.2em;
+}
+
+.highlight-section {
+  background: #fffbe7;
+  padding: 40px 0;
+  border-radius: 24px;
+  margin: 40px auto 0;
+  box-shadow: 0 6px 34px #ffe7b544;
+  width: 96%;
+  max-width: 900px;
+}
+
+/* Rest as in previous CSS: Navbar, card, booking form, contact, footer, etc. */
